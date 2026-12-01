@@ -1,4 +1,4 @@
-![GenAI: Paired](assets/4-paired.svg)
+[![GenAI: Paired](https://git.xn--k-0fa.se/mikee/ai-badges/raw/branch/main/assets/4-paired.svg)](https://git.xn--k-0fa.se/mikee/ai-badges)
 
 # GenAI usage badges
 
